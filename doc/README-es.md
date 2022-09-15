@@ -306,3 +306,4 @@ Para más información acerca de cómo construir tu propio mecanismo de almacena
 [npm-version-image]: https://badgen.net/npm/v/multer
 [ossf-scorecard-badge]: https://api.scorecard.dev/projects/github.com/expressjs/multer/badge
 [ossf-scorecard-visualizer]: https://ossf.github.io/scorecard-visualizer/#/projects/github.com/expressjs/multer
+# updated 2022-09-15T20:55:55
